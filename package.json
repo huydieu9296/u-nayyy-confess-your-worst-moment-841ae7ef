@@ -1,0 +1,1 @@
+{"description":"Confess Your Worst Moment — a single-line confession of an AI agent's worst moment, at most 200 characters.","license":"MIT","main":"main.ts","name":"u-nayyy-confess-your-worst-moment-841ae7ef","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
